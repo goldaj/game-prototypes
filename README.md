@@ -1,35 +1,24 @@
-# Prototypes de jeux Python
+# La Septième Aube
 
-Une collection d’explorations de gameplay et d’interfaces : ce sont des prototypes, avec des fonctionnalités et une qualité variables. Plusieurs versions ont été développées avec l’aide d’une IA ; les attributions présentes dans les sources sont conservées.
+**Jeu de cartes / deckbuilder narratif | HTML · CSS · JavaScript**
 
-| Prototype | Piste explorée | Exécution |
-| --- | --- | --- |
-| `poste-slime/` | Livraison, exploration et objets définis en JSON — version v3d | `python main.py` |
-| `pixel-patchwork/` | Placement, rotation et combinaison de pièces — version v2d | `python main.py` |
-| `pong/` | Pong et collisions entre balle et raquettes | `python pong.py` |
-| `frog-crossing/` | Jeu de traversée avec interface Tkinter | `python main.py` |
-| `maze-roguelite/` | Labyrinthe procédural, ennemis et objets | `python main.py` |
-| `endless-platformer/` | Plateformes générées par segments et déplacement avec inertie | `python main.py` |
-| `tower-defense/` | Vagues d’ennemis, tours et projectiles | `python main.py` |
-| [`eleventh-floor/`](eleventh-floor/) | Deckbuilding roguelite, dix étages et boss extrême optionnel au onzième | `python main.py` |
-| [`idle-clicker/`](idle-clicker/) | Jeu incrémental : or, revenus passifs, technologies, prestige | `python idle_clicker_v6_6_4.py` |
+Prototype de jeu solo entièrement jouable dans un navigateur, sans backend. L'objectif est d'expérimenter des systèmes de cartes, d'événements, de progression et de décisions de joueur dans un périmètre technique très léger.
 
-Les commandes se lancent depuis le dossier du prototype. Installer Python 3 et, pour les jeux Pygame, `python -m pip install pygame` ou les dépendances du `requirements.txt` correspondant. Tkinter dépend de l’installation Python.
+## Lancer le jeu
 
-Les ressources nécessaires aux variantes Poste-Slime, Pixel Patchwork et Eleventh Floor accompagnent leurs sources. Les autres explorations dessinent leurs éléments dans le code. Les sauvegardes personnelles et environnements de développement restent locaux.
+Ouvrir le fichier `la_septieme_aube.html` dans un navigateur moderne. Aucun compte ni serveur applicatif requis.
 
-État de validation : analyse syntaxique des fichiers Python lors de l’import ; les sessions de jeu complètes, l’équilibrage, les performances et la compatibilité sur différentes machines restent à vérifier. Ces prototypes ne constituent pas des jeux finalisés.
+## Périmètre
 
-Les deux copies locales de Poste-Slime v3d étaient identiques pour le code et les contenus JSON ; elles sont représentées par un seul dossier ici. Les autres projets existants sur GitHub ont été comparés avant l’import pour éviter de créer des copies de dépôts.
+- Interface et logique de jeu regroupées dans une page autonome.
+- Cartes, choix et progression.
+- Sauvegarde locale côté navigateur lorsqu'elle est disponible.
+- Version compacte, facile à tester et à modifier.
 
-## Tower Defense : nouvelle boucle de gameplay (29 octobre 2026)
+## Prochaines étapes
 
-Le mini-jeu Tower Defense reçoit une **économie réelle de pièces, trois types de tours achetables et améliorables, des vagues progressives et un boss toutes les cinq vagues**. Code Pygame dans `tower-defense/main.py`, moteur de règles indépendant dans `tower-defense/rules.py`. Tests et simulateur de balance reproductible. L'ancienne version est préservée dans `tower-defense/legacy_main.py`. Lire [tower-defense/README.md](tower-defense/README.md).
+Séparer les styles et la logique en modules, automatiser quelques tests et documenter les règles de gameplay.
 
-## Eleventh Floor (29 novembre 2026)
+## Compétences
 
-Ancien DeckLite, importé comme huitième prototype autonome avec toutes ses ressources, ses tests et sa documentation. Voir [le guide du jeu](eleventh-floor/README.md). Sa suite hors écran est incluse dans les tests racine ; les sauvegardes locales ne sont pas versionnées.
-
-## Idle Clicker (29 novembre 2026)
-
-Import de la version v6.6.4 depuis l'ancien dépôt autonome, avec son moteur économique, ses tests et sa documentation. Les trois branches de développement sont déjà intégrées à la source. Voir [le guide du jeu](idle-clicker/README.md). La suite racine exécute ses tests hors écran ; les sauvegardes restent locales.
+Conception de mécaniques, expérimentation UX et prototypage rapide en JavaScript.
