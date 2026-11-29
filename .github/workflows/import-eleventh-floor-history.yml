@@ -1,0 +1,32 @@
+name: Preserve original Eleventh Floor history
+
+on:
+  push:
+    branches:
+      - archive/eleventh-floor-original
+    paths:
+      - '.github/workflows/import-eleventh-floor-history.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch and verify the original public repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags https://github.com/goldaj/decklite-roguelite-deckbuilder.git refs/heads/master:refs/remotes/legacy/master
+          original="$(git rev-parse refs/remotes/legacy/master)"
+          test "$original" = "bde810acc502a1ecf5e3880174ae4010667f09ff"
+          test "$(git rev-list --count "$original")" = 30
+          git fsck --connectivity-only "$original"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge -s ours --allow-unrelated-histories --no-ff "$original" -m "Archive native history of Eleventh Floor"
+          git push origin HEAD:refs/heads/archive/eleventh-floor-original
