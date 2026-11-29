@@ -1,0 +1,415 @@
+{
+  "source_repository": "goldaj/idle-clicker-tkinter",
+  "source_branch": "main",
+  "source_head": "4e546d7057cd3b5d1e895829ce89a4a5041574be",
+  "source_tree": "041f7e2132a4bfe8c94ed9d4c269c1a9f55cb6cb",
+  "destination_repository": "goldaj/python-game-prototypes",
+  "destination_subdirectory": "idle-clicker",
+  "snapshot_commit": "02e473d884d52fa543f88820a93d820f24e0f05b",
+  "date": "2026-11-29",
+  "note": "Source metadata inventory, not native Git object archive. All 17 tracked file bytes and modes preserved in snapshot commit. All three source work branches fully merged. Personal saves not tracked.",
+  "branches": [
+    {
+      "name": "chatgpt/review-20261024",
+      "sha": "0c4013ca122fc26c2cf583646e0d110b7121612b",
+      "exclusive_commits": 0
+    },
+    {
+      "name": "feat/idle-purchase-advisor-autosave-20261029",
+      "sha": "86f4b1c5fb550f335e92ad241acb01f40848e7e5",
+      "exclusive_commits": 0
+    },
+    {
+      "name": "fix/idle-exact-buy-max-20261029",
+      "sha": "0552e6cc9c37b5e190b0c5e55608d0040ee6a4bb",
+      "exclusive_commits": 0
+    },
+    {
+      "name": "main",
+      "sha": "4e546d7057cd3b5d1e895829ce89a4a5041574be",
+      "exclusive_commits": null
+    }
+  ],
+  "commits": [
+    {
+      "sha": "4e546d7057cd3b5d1e895829ce89a4a5041574be",
+      "author_date": "2026-10-30T12:45:16Z",
+      "committer_date": "2026-10-30T12:45:16Z",
+      "message": "docs: audit et passation Idle Clicker",
+      "tree": "041f7e2132a4bfe8c94ed9d4c269c1a9f55cb6cb",
+      "parents": [
+        "caca2be5d2e08a7bbf46f5b2d5912bb91eb33196"
+      ]
+    },
+    {
+      "sha": "caca2be5d2e08a7bbf46f5b2d5912bb91eb33196",
+      "author_date": "2026-10-30T12:39:37Z",
+      "committer_date": "2026-10-30T12:39:37Z",
+      "message": "docs: capture GitHub branches and safety-critical handoff",
+      "tree": "a62278765c37015f9aebf783af82ce86e1223fa2",
+      "parents": [
+        "0f1a227577215ea71b3764135b0e8e535781668d"
+      ]
+    },
+    {
+      "sha": "0f1a227577215ea71b3764135b0e8e535781668d",
+      "author_date": "2026-10-30T11:15:10Z",
+      "committer_date": "2026-10-30T11:15:10Z",
+      "message": "docs: audit Idle Clicker branches et passation QA",
+      "tree": "56706a3c88b6f923c0fda78941f02630cbaf8ed9",
+      "parents": [
+        "a901d45b60348778281733e5d519e80592d9088f"
+      ]
+    },
+    {
+      "sha": "a901d45b60348778281733e5d519e80592d9088f",
+      "author_date": "2026-10-29T15:02:50Z",
+      "committer_date": "2026-10-29T15:02:50Z",
+      "message": "Merge pull request #3 from goldaj/fix/idle-exact-buy-max-20261029\n\nfix: exact bounded Buy Max with rounded unit costs and regression tests",
+      "tree": "3dc7a2b41763b0b07ad69dc5abe4f5f2daeffd79",
+      "parents": [
+        "b645b16d4d4cedc280f8232fc37a1376ab42b9ed",
+        "0552e6cc9c37b5e190b0c5e55608d0040ee6a4bb"
+      ]
+    },
+    {
+      "sha": "0552e6cc9c37b5e190b0c5e55608d0040ee6a4bb",
+      "author_date": "2026-10-29T15:00:09Z",
+      "committer_date": "2026-10-29T15:00:09Z",
+      "message": "merge: reconcile numeric save safety with purchase advisor and exact Buy Max",
+      "tree": "3dc7a2b41763b0b07ad69dc5abe4f5f2daeffd79",
+      "parents": [
+        "18f19aa9cc125a1d8b8a9b33a911253c5d283d31",
+        "b645b16d4d4cedc280f8232fc37a1376ab42b9ed"
+      ]
+    },
+    {
+      "sha": "b645b16d4d4cedc280f8232fc37a1376ab42b9ed",
+      "author_date": "2026-10-29T14:41:45Z",
+      "committer_date": "2026-10-29T14:41:45Z",
+      "message": "merge: headless safety and numeric guards (#1)\n\n[ChatGPT] Sécurisation des nombres non finis et tests GUI indépendants",
+      "tree": "4e19ae4b405c36e62f68f877608a937f84e2e22b",
+      "parents": [
+        "66ae34e7f1fb329cd8ae5cc14a8b9c416a119529",
+        "0c4013ca122fc26c2cf583646e0d110b7121612b"
+      ]
+    },
+    {
+      "sha": "18f19aa9cc125a1d8b8a9b33a911253c5d283d31",
+      "author_date": "2026-10-29T13:08:55Z",
+      "committer_date": "2026-10-29T13:08:55Z",
+      "message": "docs(idle): specify exact bulk pricing, caps, tests and Codex merge order",
+      "tree": "684bf86a227968f783bb555c6eb6a6ada109d914",
+      "parents": [
+        "f49d38dd6af204a3d1acac6d8c36579f1aa26b58"
+      ]
+    },
+    {
+      "sha": "f49d38dd6af204a3d1acac6d8c36579f1aa26b58",
+      "author_date": "2026-10-29T13:08:28Z",
+      "committer_date": "2026-10-29T13:08:28Z",
+      "message": "docs(ci): hand off exact bulk-purchase safety and test all economy regressions",
+      "tree": "5de8950695487dbdbab6f0ad6829c6dfc088f8c4",
+      "parents": [
+        "75be47622e4e434710dcafdab5a96a2c13011a87"
+      ]
+    },
+    {
+      "sha": "75be47622e4e434710dcafdab5a96a2c13011a87",
+      "author_date": "2026-10-29T13:08:24Z",
+      "committer_date": "2026-10-29T13:08:24Z",
+      "message": "docs(ci): hand off exact bulk-purchase safety and test all economy regressions",
+      "tree": "22676af9c2549dac8591322b4a693fd634971ff7",
+      "parents": [
+        "050487726067854be5fae50fee58e2193c12dff6"
+      ]
+    },
+    {
+      "sha": "050487726067854be5fae50fee58e2193c12dff6",
+      "author_date": "2026-10-29T13:08:20Z",
+      "committer_date": "2026-10-29T13:08:20Z",
+      "message": "docs(ci): hand off exact bulk-purchase safety and test all economy regressions",
+      "tree": "5a414d5a1b15b3f7262d9bc28044e04fa2145608",
+      "parents": [
+        "6829143360953a308dd0c0212ddb2baabafe0b73"
+      ]
+    },
+    {
+      "sha": "6829143360953a308dd0c0212ddb2baabafe0b73",
+      "author_date": "2026-10-29T13:08:17Z",
+      "committer_date": "2026-10-29T13:08:17Z",
+      "message": "docs(ci): hand off exact bulk-purchase safety and test all economy regressions",
+      "tree": "b5f003eeb1790ba6decaa40a51da4d6276e34e3f",
+      "parents": [
+        "9b5f79fb3eae6198cd206b3da4713fd0bd8c042b"
+      ]
+    },
+    {
+      "sha": "9b5f79fb3eae6198cd206b3da4713fd0bd8c042b",
+      "author_date": "2026-10-29T13:07:42Z",
+      "committer_date": "2026-10-29T13:07:42Z",
+      "message": "test(idle): compare bulk purchases with 250 deterministic unit loops and huge budgets",
+      "tree": "38595af506066165de69454aa346b1ce1bbb9c19",
+      "parents": [
+        "1d9b71bc645c6f554ffac93a720577467ffe9781"
+      ]
+    },
+    {
+      "sha": "1d9b71bc645c6f554ffac93a720577467ffe9781",
+      "author_date": "2026-10-29T13:07:21Z",
+      "committer_date": "2026-10-29T13:07:21Z",
+      "message": "fix(idle): use exact bounded bulk purchase in GUI and handle overflow prices",
+      "tree": "5a691cd9d965a5ed8539abb329972c7f19a6f3fd",
+      "parents": [
+        "20d2f77eda14245ba5b5c97c584d37ed90e813b3"
+      ]
+    },
+    {
+      "sha": "20d2f77eda14245ba5b5c97c584d37ed90e813b3",
+      "author_date": "2026-10-29T13:06:48Z",
+      "committer_date": "2026-10-29T13:06:48Z",
+      "message": "fix(idle): bound maximum purchases while matching exact rounded unit costs",
+      "tree": "96b668e113a39aa2530d322e246cf0d05f68a710",
+      "parents": [
+        "86f4b1c5fb550f335e92ad241acb01f40848e7e5"
+      ]
+    },
+    {
+      "sha": "86f4b1c5fb550f335e92ad241acb01f40848e7e5",
+      "author_date": "2026-10-29T13:04:43Z",
+      "committer_date": "2026-10-29T13:04:43Z",
+      "message": "docs(idle): record completed feature, CI scope and safe Codex continuation",
+      "tree": "e35af1d98185f33174756834a14b51635dfd4861",
+      "parents": [
+        "9cba395aa245d86af3326530862c1e470a12326b"
+      ]
+    },
+    {
+      "sha": "9cba395aa245d86af3326530862c1e470a12326b",
+      "author_date": "2026-10-29T13:04:40Z",
+      "committer_date": "2026-10-29T13:04:40Z",
+      "message": "docs(idle): record completed feature, CI scope and safe Codex continuation",
+      "tree": "b55617939bb5992d583d29fed3b3d20dac4e5ea9",
+      "parents": [
+        "07835ea953164d83205b3defc53adb718ad5322f"
+      ]
+    },
+    {
+      "sha": "07835ea953164d83205b3defc53adb718ad5322f",
+      "author_date": "2026-10-29T13:04:32Z",
+      "committer_date": "2026-10-29T13:04:32Z",
+      "message": "docs(idle): record completed feature, CI scope and safe Codex continuation",
+      "tree": "55744852773e015f3142084345f89be619594e99",
+      "parents": [
+        "27837a9d626cc671612d359ef648b36d4387fd5a"
+      ]
+    },
+    {
+      "sha": "27837a9d626cc671612d359ef648b36d4387fd5a",
+      "author_date": "2026-10-29T13:03:48Z",
+      "committer_date": "2026-10-29T13:03:48Z",
+      "message": "docs(idle): describe user-facing advisor, autosave and tested boundaries",
+      "tree": "4a796323648b6a64dfa71885ab853c7364e5d6b0",
+      "parents": [
+        "1b42b8c427a2f6cdec39947dbd282633c223e451"
+      ]
+    },
+    {
+      "sha": "1b42b8c427a2f6cdec39947dbd282633c223e451",
+      "author_date": "2026-10-29T13:03:17Z",
+      "committer_date": "2026-10-29T13:03:17Z",
+      "message": "test(idle): verify advice, safe economic bounds and no-GUI CI",
+      "tree": "fe92e2826fe6be8e9d50894eb88a3d32d153f561",
+      "parents": [
+        "520785ad246165a889d0635fbd100d5d0c5ca15d"
+      ]
+    },
+    {
+      "sha": "520785ad246165a889d0635fbd100d5d0c5ca15d",
+      "author_date": "2026-10-29T13:03:13Z",
+      "committer_date": "2026-10-29T13:03:13Z",
+      "message": "test(idle): verify advice, safe economic bounds and no-GUI CI",
+      "tree": "c9ade836354bc06dd4f1ebd6ed73ef1774463531",
+      "parents": [
+        "f5c38f5a4406a2863cbd659dcfa8736d422c6c26"
+      ]
+    },
+    {
+      "sha": "f5c38f5a4406a2863cbd659dcfa8736d422c6c26",
+      "author_date": "2026-10-29T13:02:49Z",
+      "committer_date": "2026-10-29T13:02:49Z",
+      "message": "feat(idle): show strategy advice in UI and autosave every minute",
+      "tree": "8ad7d5f09ca7e6ae6115b439eb0694a86fd57987",
+      "parents": [
+        "bf6e74b27933c015499968534e7a8c53b8fd98cd"
+      ]
+    },
+    {
+      "sha": "bf6e74b27933c015499968534e7a8c53b8fd98cd",
+      "author_date": "2026-10-29T13:02:17Z",
+      "committer_date": "2026-10-29T13:02:17Z",
+      "message": "feat(idle): add pure ROI purchase advisor and wait-time model",
+      "tree": "1940a6026e5e220b08638d91d9663a1d927deb63",
+      "parents": [
+        "66ae34e7f1fb329cd8ae5cc14a8b9c416a119529"
+      ]
+    },
+    {
+      "sha": "0c4013ca122fc26c2cf583646e0d110b7121612b",
+      "author_date": "2026-10-24T15:05:37Z",
+      "committer_date": "2026-10-24T15:05:37Z",
+      "message": "test: prevent invalid save coins and timestamps from breaking economy",
+      "tree": "4e19ae4b405c36e62f68f877608a937f84e2e22b",
+      "parents": [
+        "71ae79c5a2a387a80dc34e9be6703b802cdb8be4"
+      ]
+    },
+    {
+      "sha": "71ae79c5a2a387a80dc34e9be6703b802cdb8be4",
+      "author_date": "2026-10-24T15:04:59Z",
+      "committer_date": "2026-10-24T15:04:59Z",
+      "message": "fix: reject NaN/infinite coins and timestamps when restoring Idle Clicker saves",
+      "tree": "6ddc6e667bceed84e178ee29ab8616beb4f82f49",
+      "parents": [
+        "200d7c3d6b2cb9dab770027591caa3b7656db507"
+      ]
+    },
+    {
+      "sha": "200d7c3d6b2cb9dab770027591caa3b7656db507",
+      "author_date": "2026-10-24T14:28:06Z",
+      "committer_date": "2026-10-24T14:28:06Z",
+      "message": "docs: log user request and parallel branch handoff",
+      "tree": "89dd9a996d817910c3f0434d0f5563f281d7b02d",
+      "parents": [
+        "1393780e2440c4e6b43562f1dce5f87728cd9487"
+      ]
+    },
+    {
+      "sha": "1393780e2440c4e6b43562f1dce5f87728cd9487",
+      "author_date": "2026-10-24T14:27:47Z",
+      "committer_date": "2026-10-24T14:27:47Z",
+      "message": "ci: validate numeric helpers on PR",
+      "tree": "72d98ba18003059528dc4ef8b15aeb039c3e2da9",
+      "parents": [
+        "7dbe3fd2c4ddec1f8cc6e5f32a8162ad5e14f4aa"
+      ]
+    },
+    {
+      "sha": "7dbe3fd2c4ddec1f8cc6e5f32a8162ad5e14f4aa",
+      "author_date": "2026-10-24T14:27:45Z",
+      "committer_date": "2026-10-24T14:27:45Z",
+      "message": "test: headless numeric helper regression without Tk GUI",
+      "tree": "d8b2fc9b58b946e88f8a867bb71903dc3bc2360f",
+      "parents": [
+        "68f6024453c41d926de113e1d37fad258658088a"
+      ]
+    },
+    {
+      "sha": "68f6024453c41d926de113e1d37fad258658088a",
+      "author_date": "2026-10-24T14:27:28Z",
+      "committer_date": "2026-10-24T14:27:28Z",
+      "message": "fix: handle invalid and non-finite numbers in idle clicker UI",
+      "tree": "716e98453b05047b179b29ccb96a21567eac17f0",
+      "parents": [
+        "66ae34e7f1fb329cd8ae5cc14a8b9c416a119529"
+      ]
+    },
+    {
+      "sha": "66ae34e7f1fb329cd8ae5cc14a8b9c416a119529",
+      "author_date": "2026-10-24T11:32:56Z",
+      "committer_date": "2026-10-24T11:32:56Z",
+      "message": "docs: document Codex instructions and project history",
+      "tree": "efc47affe374439932145e4698976213a1132ad5",
+      "parents": [
+        "d84f818cc76c151da02e508121c1f63ad0dbf69c"
+      ]
+    },
+    {
+      "sha": "d84f818cc76c151da02e508121c1f63ad0dbf69c",
+      "author_date": "2026-10-24T11:31:34Z",
+      "committer_date": "2026-10-24T11:31:34Z",
+      "message": "docs: index Codex instructions and recoverable ChatGPT project history",
+      "tree": "9adf8c796a8d8ebc018b17266a9a9d81113979c7",
+      "parents": [
+        "4e1aee79c5d2c4643fd3241c14d5fa74e82a1632"
+      ]
+    },
+    {
+      "sha": "4e1aee79c5d2c4643fd3241c14d5fa74e82a1632",
+      "author_date": "2026-10-18T15:17:31Z",
+      "committer_date": "2026-10-18T15:17:31Z",
+      "message": "docs: connect Moonrail to the game portfolio comparison",
+      "tree": "8a6a40d4b1c3f3834cbb120cc954139e27391d16",
+      "parents": [
+        "97b78cfcc52cf609cf16f4ae73f71ce87de99347"
+      ]
+    },
+    {
+      "sha": "97b78cfcc52cf609cf16f4ae73f71ce87de99347",
+      "author_date": "2026-10-18T15:11:43Z",
+      "committer_date": "2026-10-18T15:11:43Z",
+      "message": "docs: give portfolio project a descriptive name and comparison",
+      "tree": "dd9aec0a0913701077f01cb4e1707b24d5669d0c",
+      "parents": [
+        "ab94ecab5ac82341996380fcc3f475ae8093d988"
+      ]
+    },
+    {
+      "sha": "ab94ecab5ac82341996380fcc3f475ae8093d988",
+      "author_date": "2026-10-18T15:03:58Z",
+      "committer_date": "2026-10-18T15:03:58Z",
+      "message": "chore: preserve latest prototype and prepare portfolio sources",
+      "tree": "6a1c359b649555934421a9d6c8a5eea4198b36cd",
+      "parents": [
+        "5f43d3f6f0305df12cef0412fbc78be285f09509"
+      ]
+    },
+    {
+      "sha": "5f43d3f6f0305df12cef0412fbc78be285f09509",
+      "author_date": "2025-08-24T14:07:16Z",
+      "committer_date": "2025-08-24T14:07:16Z",
+      "message": "initial commit",
+      "tree": "945ae95561dcc7ad9d6710bbaca3c151f84689c8",
+      "parents": [
+        "77e501948dd5343fe547bbdd42cd94db8ac536b4"
+      ]
+    },
+    {
+      "sha": "77e501948dd5343fe547bbdd42cd94db8ac536b4",
+      "author_date": "2025-08-24T14:02:46Z",
+      "committer_date": "2025-08-24T14:02:46Z",
+      "message": "Create README.md",
+      "tree": "c12d7c0ed49ad9c7aa938743ba6fdee54b6b7fe1",
+      "parents": []
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 3,
+      "title": "fix: exact bounded Buy Max with rounded unit costs and regression tests",
+      "state": "closed",
+      "merged_at": "2026-10-29T15:02:51Z",
+      "base": "main",
+      "head": "fix/idle-exact-buy-max-20261029",
+      "merge_commit_sha": "a901d45b60348778281733e5d519e80592d9088f"
+    },
+    {
+      "number": 2,
+      "title": "feat: Idle Clicker live upgrade advisor and 60-second autosave",
+      "state": "closed",
+      "merged_at": "2026-10-29T15:02:53Z",
+      "base": "main",
+      "head": "feat/idle-purchase-advisor-autosave-20261029",
+      "merge_commit_sha": "86f4b1c5fb550f335e92ad241acb01f40848e7e5"
+    },
+    {
+      "number": 1,
+      "title": "[ChatGPT] Sécurisation des nombres non finis et tests GUI indépendants",
+      "state": "closed",
+      "merged_at": "2026-10-29T14:41:45Z",
+      "base": "main",
+      "head": "chatgpt/review-20261024",
+      "merge_commit_sha": "b645b16d4d4cedc280f8232fc37a1376ab42b9ed"
+    }
+  ]
+}

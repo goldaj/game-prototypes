@@ -2,7 +2,7 @@
 
 **Lire README.md puis docs/CHATGPT_PROJECT_HISTORY.md avant chaque changement.**
 
-Projet : Collection de 8 prototypes Python autonomes : Poste-Slime, Pixel Patchwork, Pong, Frog Crossing, Maze Roguelite, Endless Platformer, Tower Defense et Eleventh Floor.
+Projet : Collection de 9 prototypes Python autonomes : Poste-Slime, Pixel Patchwork, Pong, Frog Crossing, Maze Roguelite, Endless Platformer, Tower Defense, Eleventh Floor et Idle Clicker.
 
 Règles : Conserver les dossiers de chaque jeu et leurs attributions ; commandes à exécuter dans chaque sous-dossier. Ne pas déclarer les jeux finalisés.
 
@@ -15,3 +15,7 @@ Lire `tower-defense/README.md`. L'ancien jeu se trouve dans `tower-defense/legac
 ## Eleventh Floor (2026-11-29)
 
 Lire `eleventh-floor/AGENTS.md` avant d'intervenir dans ce jeu. Le dossier contient l'intégralité de la version importée de DeckLite et ses tests propres ; ne pas fusionner ses règles avec les autres deckbuilders. La suite racine appelle les tests du jeu en sous-processus depuis son dossier. L'historique antérieur est documenté dans `eleventh-floor/docs/IMPORT_HISTORY.json`.
+
+## Idle Clicker (2026-11-29)
+
+Lire `idle-clicker/AGENTS.md` avant d'intervenir. Le jeu reste autonome, avec son propre moteur économique, ses tests et ses sauvegardes locales. La suite racine appelle ses tests en sous-processus depuis son dossier. L'historique de l'import figure dans `idle-clicker/docs/IMPORT_HISTORY.json`.

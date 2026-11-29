@@ -1,4 +1,7 @@
 # Idle Clicker — jeu de progression Tkinter
+
+> Depuis le 29 novembre 2026, ce jeu est conservé dans `python-game-prototypes/idle-clicker/`. Toutes les branches de l'ancien dépôt sont intégrées à la version importée. Les notes de branches et de PR ci-dessous sont historiques. Les workflows imbriqués sont conservés comme références ; la CI du dépôt commun lance les tests via `tests/test_idle_clicker.py` à la racine.
+
 Run:
 ```bash
 python idle_clicker_v6_6_4.py
@@ -15,7 +18,7 @@ Dans un environnement virtuel, installer les dépendances avec `python -m pip in
 | [DeckLite](https://github.com/goldaj/decklite-roguelite-deckbuilder) | Construire son deck pendant une run, choisir des récompenses, événements et boutique méta | Prototype Pygame concentré dans `main.py` |
 | [Exploration sur tuiles](https://github.com/goldaj/tilemap-exploration-roguelite) | Se déplacer sur une grille, rencontrer des ennemis, gérer objets et boutique | Modules monde/combat/interface, tuiles et sprites |
 | [Chess Roguelite](https://github.com/goldaj/chess-roguelite) | Déplacer des pièces d'échecs et acquérir des améliorations entre les affrontements | Plateau, IA, progression et interface souris |
-| [Idle Clicker](https://github.com/goldaj/idle-clicker-tkinter) | Clics, revenus et achats avec coût dynamique | Interface de bureau Tkinter/ttkbootstrap |
+| Idle Clicker | Clics, revenus et achats avec coût dynamique | Interface de bureau Tkinter/ttkbootstrap |
 
 Ces dépôts conservent des expériences distinctes, à différents niveaux d'avancement.
 
@@ -28,3 +31,15 @@ Contrôles sans fenêtre : `python -m unittest discover -s tests -p 'test_idle_e
 ## Achat maximum exact et sûr — reprise 2026-10-29
 
 La branche empilée `fix/idle-exact-buy-max-20261029` corrige le bouton **Max**. Le cumul utilise désormais exactement les **mêmes prix entiers arrondis individuellement** que les achats simples, et évite les boucles non bornées en limitant le calcul à 10 000 achats par clic. Si cette borne est atteinte alors que d'autres unités sont encore achetables, le jeu le signale. Les coûts débordant la plage numérique deviennent indisponibles (au lieu de revenir au prix initial). Voir `docs/EXACT_BULK_PURCHASE.md`, avec tests sans interface.
+
+## Exécution et tests dans le dépôt commun
+
+Depuis le dossier `idle-clicker/` :
+
+```bash
+python -m pip install -r requirements.txt
+python idle_clicker_v6_6_4.py
+python -m unittest discover -s tests -p 'test_*.py' -v
+```
+
+Les sauvegardes personnelles `idle_save.json` et les copies `.bak` restent ignorées par Git. Pour reprendre une installation précédente, conserver une copie de précaution avant de déplacer sa sauvegarde à côté du script. Le manifeste `docs/IMPORT_HISTORY.json` conserve les références de l'ancien dépôt ; l'import exact est dans le commit `02e473d884d52fa543f88820a93d820f24e0f05b`. Les tests graphiques restent à réaliser.

@@ -14,6 +14,7 @@ ENTRYPOINTS = (
     "poste-slime/main.py",
     "tower-defense/main.py",
     "eleventh-floor/main.py",
+    "idle-clicker/idle_clicker_v6_6_4.py",
 )
 
 

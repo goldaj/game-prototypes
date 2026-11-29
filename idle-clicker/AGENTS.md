@@ -33,3 +33,9 @@ La PR de correctif `fix/idle-exact-buy-max-20261029` dépend de la PR d'origine 
 - Vérifier les 250 scénarios reproductibles + cas d'arrondi, budgets énormes et saisies invalides dans `tests/test_bulk_purchase.py`.
 - Aucun test de GUI avec sauvegarde réelle n'est fourni par ces tests purs ; conserver les saves. Tester manuellement l'achat Max, achats simples, prestige et sauvegarde avant fusion.
 - Workflow `.github/workflows/idle-economy.yml` exécute désormais tous les `test_*.py`.
+
+## Intégration au dépôt commun (2026-11-29)
+
+- Les trois anciennes branches de travail sont entièrement intégrées à la source `main` importée ; les consignes de fusion ci-dessus sont historiques.
+- Exécuter le jeu et ses tests depuis `idle-clicker/`. La CI racine lance la suite isolée via `tests/test_idle_clicker.py` ; les workflows imbriqués sont des références historiques et ne se déclenchent pas seuls.
+- Conserver les sauvegardes localement et ne modifier aucun autre jeu. Consulter `docs/IMPORT_HISTORY.json` pour la provenance.

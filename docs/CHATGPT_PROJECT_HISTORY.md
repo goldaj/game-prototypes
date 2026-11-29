@@ -43,3 +43,9 @@ Assistant (résumé non verbatim) : sélection du prototype Tower Defense après
 **Utilisateur (verbatim)** : « tu peux le déplacer vers https://github.com/goldaj/python-game-prototypes et le nommer `eleventh-floor` Je supprimerai son repo quand ça sera fait de ton côté » (lien et espaces normalisés).
 
 **Assistant (résumé non verbatim)** : import de l'ancien DeckLite sous `eleventh-floor/`, source `master` à `bde810acc502a1ecf5e3880174ae4010667f09ff`. Deux branches de développement déjà fusionnées sans commits exclusifs. Copie exacte de 40 fichiers vérifiée par empreintes Git, dans `283c7a2d855df34685478216f88427542f1aa06d`. Renommage de l'interface et intégration des tests dans le dépôt commun, sans modification du gameplay. Aucun dépôt source supprimé. Historique Git natif non transféré par le connecteur ; manifeste des commits/PR conservé. Tests graphiques non exécutés.
+
+## 2026-11-29 — import Idle Clicker
+
+**Utilisateur (résumé non verbatim)** : regrouper `idle-clicker-tkinter` dans ce dépôt sous le nom `idle-clicker`, puis supprimer lui-même le dépôt d'origine.
+
+**Assistant (résumé non verbatim)** : import depuis `main` à `4e546d7057cd3b5d1e895829ce89a4a5041574be`. Les trois branches de travail n'ont aucun commit exclusif. Les 17 fichiers suivis et leurs modes ont été copiés et vérifiés par empreintes Git dans le commit `02e473d884d52fa543f88820a93d820f24e0f05b`. Intégration de la documentation et des tests à la collection, sans changement du gameplay. L'historique Git natif n'a pas été transféré ; le manifeste des commits et PR est conservé. Aucun dépôt source supprimé et aucune session graphique exécutée.

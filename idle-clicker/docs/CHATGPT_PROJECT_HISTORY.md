@@ -40,3 +40,9 @@ AGENTS.md existe déjà ; l'archive manque. Il manque encore les questions et r�
 ## 2026-10-29 — bouton Max, suite de la conversation (résumé non verbatim)
 
 L'utilisateur a demandé de continuer immédiatement les améliorations GitHub tout en excluant pour cette conversation mini-LLM, Éclaire, Space Invaders et Android Widget Lab après sa finalisation. Inspection de la branche existante du conseiller d'achat / autosave, puis prise en charge de la limite de l'achat Max sur une **branche dérivée**, sans modifier ni fusionner `main` ou la PR de base. La boucle historique d'achat élément par élément ne bornait pas les itérations, le calcul auxiliaire fermé approximait les arrondis et les coûts débordant la plage numérique revenaient au prix de base. Nouveau moteur `plan_bulk_purchase`, tests purs et documentation `docs/EXACT_BULK_PURCHASE.md`. Toute affirmation de test doit provenir du run GitHub ou d'une exécution locale réellement effectuée. Pas de lancement Tkinter ni d'accès aux sauvegardes privées.
+
+## 2026-11-29 — migration du dépôt
+
+**Utilisateur (résumé non verbatim)** : transférer le jeu dans `goldaj/python-game-prototypes/idle-clicker` avant suppression manuelle de l'ancien dépôt.
+
+**Assistant (résumé non verbatim)** : les trois branches de développement sont déjà intégrées à `main`. Import exact des 17 fichiers suivis, modes et empreintes vérifiés dans `02e473d884d52fa543f88820a93d820f24e0f05b`, puis intégration à la documentation et aux tests du dépôt commun. Aucun changement de gameplay. Les métadonnées des commits et PR restent dans `IMPORT_HISTORY.json`, mais pas l'historique Git natif. Sauvegardes locales non transférées ; aucune session graphique exécutée.

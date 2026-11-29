@@ -12,6 +12,7 @@ Une collection d’explorations de gameplay et d’interfaces : ce sont des prot
 | `endless-platformer/` | Plateformes générées par segments et déplacement avec inertie | `python main.py` |
 | `tower-defense/` | Vagues d’ennemis, tours et projectiles | `python main.py` |
 | [`eleventh-floor/`](eleventh-floor/) | Deckbuilding roguelite, dix étages et boss extrême optionnel au onzième | `python main.py` |
+| [`idle-clicker/`](idle-clicker/) | Jeu incrémental : or, revenus passifs, technologies, prestige | `python idle_clicker_v6_6_4.py` |
 
 Les commandes se lancent depuis le dossier du prototype. Installer Python 3 et, pour les jeux Pygame, `python -m pip install pygame` ou les dépendances du `requirements.txt` correspondant. Tkinter dépend de l’installation Python.
 
@@ -28,3 +29,7 @@ Le mini-jeu Tower Defense reçoit une **économie réelle de pièces, trois type
 ## Eleventh Floor (29 novembre 2026)
 
 Ancien DeckLite, importé comme huitième prototype autonome avec toutes ses ressources, ses tests et sa documentation. Voir [le guide du jeu](eleventh-floor/README.md). Sa suite hors écran est incluse dans les tests racine ; les sauvegardes locales ne sont pas versionnées.
+
+## Idle Clicker (29 novembre 2026)
+
+Import de la version v6.6.4 depuis l'ancien dépôt autonome, avec son moteur économique, ses tests et sa documentation. Les trois branches de développement sont déjà intégrées à la source. Voir [le guide du jeu](idle-clicker/README.md). La suite racine exécute ses tests hors écran ; les sauvegardes restent locales.
