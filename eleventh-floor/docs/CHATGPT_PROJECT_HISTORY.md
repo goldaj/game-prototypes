@@ -43,3 +43,10 @@ Contrôleur hors-ligne de syntaxe et de structure de la sauvegarde par défaut, 
 - Branche `feat/optional-extreme-boss-combat-fix-20261029` : bloquer l'attaque d'un ennemi déjà mort, proposer de terminer la run après boss 10 ou de poursuivre sur un défi extrême avec nouvelle main/énergie et soin de 25 % PV max. Tests de l'authentique moteur `Run/Player/Enemy` avec Pygame simulé, et CI 3.10/3.12.
 - Il n'a pas été effectué de test sur interface Pygame graphique, de simulation d'équilibrage multi-seeds, ni d'accès aux sauvegardes personnelles. Seules les exécutions de CI réellement observées font foi.
 - Lire `docs/OPTIONAL_EXTREME_BOSS.md` ; comparer aux changements PR #1 et ne pas fusionner sans revue.
+
+
+## 2026-11-29 — regroupement des prototypes
+
+**Utilisateur (verbatim)** : « tu peux le déplacer vers https://github.com/goldaj/python-game-prototypes et le nommer `eleventh-floor` Je supprimerai son repo quand ça sera fait de ton côté » (lien et espaces normalisés).
+
+**Assistant (résumé non verbatim)** : import de l'ancien DeckLite sous `eleventh-floor/`, source `master` à `bde810acc502a1ecf5e3880174ae4010667f09ff`. Deux branches de développement déjà fusionnées sans commits exclusifs. Copie exacte de 40 fichiers vérifiée par empreintes Git, dans `283c7a2d855df34685478216f88427542f1aa06d`. Renommage de l'interface et intégration des tests dans le dépôt commun, sans modification du gameplay. Aucun dépôt source supprimé. Historique Git natif non transféré par le connecteur ; manifeste des commits/PR conservé. Tests graphiques non exécutés.

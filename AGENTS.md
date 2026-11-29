@@ -2,7 +2,7 @@
 
 **Lire README.md puis docs/CHATGPT_PROJECT_HISTORY.md avant chaque changement.**
 
-Projet : Collection de 7 prototypes Python autonomes : Poste-Slime, Pixel Patchwork, Pong, Frog Crossing, Maze Roguelite, Endless Platformer et Tower Defense.
+Projet : Collection de 8 prototypes Python autonomes : Poste-Slime, Pixel Patchwork, Pong, Frog Crossing, Maze Roguelite, Endless Platformer, Tower Defense et Eleventh Floor.
 
 Règles : Conserver les dossiers de chaque jeu et leurs attributions ; commandes à exécuter dans chaque sous-dossier. Ne pas déclarer les jeux finalisés.
 
@@ -11,3 +11,7 @@ Préserver la provenance et ne jamais écraser les versions existantes. Document
 ## Tower Defense v2 (2026-10-29)
 
 Lire `tower-defense/README.md`. L'ancien jeu se trouve dans `tower-defense/legacy_main.py`; l'entrée active est `tower-defense/main.py`, avec moteur indépendant `tower-defense/rules.py`. Maintenir des tests purs sans interface et un benchmark de stratégie via `tools/balance_tower_defense.py`. Corriger l'équilibrage sur mesures puis test manuel, sans présumer de l'expérience du joueur. Ne pas supprimer les autres jeux.
+
+## Eleventh Floor (2026-11-29)
+
+Lire `eleventh-floor/AGENTS.md` avant d'intervenir dans ce jeu. Le dossier contient l'intégralité de la version importée de DeckLite et ses tests propres ; ne pas fusionner ses règles avec les autres deckbuilders. La suite racine appelle les tests du jeu en sous-processus depuis son dossier. L'historique antérieur est documenté dans `eleventh-floor/docs/IMPORT_HISTORY.json`.

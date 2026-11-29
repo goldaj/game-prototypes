@@ -1,2 +1,3 @@
 #!/usr/bin/env bash
-python3 main.py
+cd -- "$(dirname -- "$0")" || exit 1
+exec python3 main.py

@@ -36,3 +36,10 @@ Contrôle syntaxique à froid AST des sept points d'entrée Pygame, avec workflo
 Utilisateur (verbatim, heure précise indisponible) : « Je ne te demande pas de créer une tâche planifiée qui continue chaque jour. Je te demande de continuer maintenant en boucle et de ne pas t'arrêter sur juste 3 améliorations alors qu'il y a plus de 40 repo et plusieurs améliorations possibles par repo ».
 
 Assistant (résumé non verbatim) : sélection du prototype Tower Defense après examen des jeux. Nouvelle économie, trois tours, vagues, boss non infini, cheminement déterministe, ciblage, état de défaite ; conservation de l'ancien code dans `tower-defense/legacy_main.py`. Tests purs et outil d'équilibrage ajoutés ; validation graphique Pygame encore nécessaire. Lire `tower-defense/README.md`.
+
+
+## 2026-11-29 — regroupement des prototypes
+
+**Utilisateur (verbatim)** : « tu peux le déplacer vers https://github.com/goldaj/python-game-prototypes et le nommer `eleventh-floor` Je supprimerai son repo quand ça sera fait de ton côté » (lien et espaces normalisés).
+
+**Assistant (résumé non verbatim)** : import de l'ancien DeckLite sous `eleventh-floor/`, source `master` à `bde810acc502a1ecf5e3880174ae4010667f09ff`. Deux branches de développement déjà fusionnées sans commits exclusifs. Copie exacte de 40 fichiers vérifiée par empreintes Git, dans `283c7a2d855df34685478216f88427542f1aa06d`. Renommage de l'interface et intégration des tests dans le dépôt commun, sans modification du gameplay. Aucun dépôt source supprimé. Historique Git natif non transféré par le connecteur ; manifeste des commits/PR conservé. Tests graphiques non exécutés.

@@ -13,6 +13,7 @@ ENTRYPOINTS = (
     "pong/pong.py",
     "poste-slime/main.py",
     "tower-defense/main.py",
+    "eleventh-floor/main.py",
 )
 
 

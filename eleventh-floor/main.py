@@ -387,7 +387,7 @@ STATE_MENU=0; STATE_SHOP=1; STATE_RUN=2; STATE_REWARD=3; STATE_GAMEOVER=4; STATE
 
 class Game:
     def __init__(self):
-        pygame.init(); pygame.display.set_caption("DeckLite — Roguelite Deckbuilder")
+        pygame.init(); pygame.display.set_caption("Eleventh Floor")
         self.screen=pygame.display.set_mode((WIDTH,HEIGHT), pygame.RESIZABLE)
         self.clock=pygame.time.Clock(); self.font=pygame.font.Font(FONT_NAME,26); self.small=pygame.font.Font(FONT_NAME,20); self.big=pygame.font.Font(FONT_NAME,40)
         load_assets(); self.save=load_save(); 
@@ -582,7 +582,7 @@ class Game:
         self.screen.blit(pnl,(x,y))
     # Scenes
     def draw_menu(self, events):
-        self.draw_bg(); title=self.big.render("DECKLITE — ROGUELITE DECKBUILDER", True, COL_UI)
+        self.draw_bg(); title=self.big.render("ELEVENTH FLOOR", True, COL_UI)
         self.screen.blit(title,(self.screen.get_width()//2 - title.get_width()//2, 90))
         start=Button(self.screen.get_width()//2-110,220,220,70,"Démarrer",self.font,on_click=self.start_run)
         shop=Button(self.screen.get_width()//2-110,310,220,70,"Boutique",self.font,on_click=self.goto_shop)

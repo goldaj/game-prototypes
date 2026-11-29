@@ -1,4 +1,4 @@
-"""Offline source and starter-save validation for DeckLite."""
+"""Offline source and starter-save validation for Eleventh Floor."""
 from __future__ import annotations
 
 import ast
@@ -38,4 +38,4 @@ if __name__ == "__main__":
     problems = validate()
     if problems:
         raise SystemExit("\n".join(problems))
-    print("OK: DeckLite source syntax and default save schema")
+    print("OK: Eleventh Floor source syntax and default save schema")

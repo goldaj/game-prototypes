@@ -11,10 +11,11 @@ Une collection d’explorations de gameplay et d’interfaces : ce sont des prot
 | `maze-roguelite/` | Labyrinthe procédural, ennemis et objets | `python main.py` |
 | `endless-platformer/` | Plateformes générées par segments et déplacement avec inertie | `python main.py` |
 | `tower-defense/` | Vagues d’ennemis, tours et projectiles | `python main.py` |
+| [`eleventh-floor/`](eleventh-floor/) | Deckbuilding roguelite, dix étages et boss extrême optionnel au onzième | `python main.py` |
 
 Les commandes se lancent depuis le dossier du prototype. Installer Python 3 et, pour les jeux Pygame, `python -m pip install pygame` ou les dépendances du `requirements.txt` correspondant. Tkinter dépend de l’installation Python.
 
-Les ressources nécessaires aux variantes Poste-Slime et Pixel Patchwork accompagnent leurs sources. Les autres explorations dessinent leurs éléments dans le code. Les sauvegardes personnelles et environnements de développement restent locaux.
+Les ressources nécessaires aux variantes Poste-Slime, Pixel Patchwork et Eleventh Floor accompagnent leurs sources. Les autres explorations dessinent leurs éléments dans le code. Les sauvegardes personnelles et environnements de développement restent locaux.
 
 État de validation : analyse syntaxique des fichiers Python lors de l’import ; les sessions de jeu complètes, l’équilibrage, les performances et la compatibilité sur différentes machines restent à vérifier. Ces prototypes ne constituent pas des jeux finalisés.
 
@@ -23,3 +24,7 @@ Les deux copies locales de Poste-Slime v3d étaient identiques pour le code et l
 ## Tower Defense : nouvelle boucle de gameplay (29 octobre 2026)
 
 Le mini-jeu Tower Defense reçoit une **économie réelle de pièces, trois types de tours achetables et améliorables, des vagues progressives et un boss toutes les cinq vagues**. Code Pygame dans `tower-defense/main.py`, moteur de règles indépendant dans `tower-defense/rules.py`. Tests et simulateur de balance reproductible. L'ancienne version est préservée dans `tower-defense/legacy_main.py`. Lire [tower-defense/README.md](tower-defense/README.md).
+
+## Eleventh Floor (29 novembre 2026)
+
+Ancien DeckLite, importé comme huitième prototype autonome avec toutes ses ressources, ses tests et sa documentation. Voir [le guide du jeu](eleventh-floor/README.md). Sa suite hors écran est incluse dans les tests racine ; les sauvegardes locales ne sont pas versionnées.
