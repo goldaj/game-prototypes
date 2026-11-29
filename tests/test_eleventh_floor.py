@@ -1,5 +1,6 @@
 """Run Eleventh Floor's original offline suite in its own project context."""
 from pathlib import Path
+import re
 import subprocess
 import sys
 import unittest
@@ -19,7 +20,9 @@ class EleventhFloorTests(unittest.TestCase):
         )
         output = completed.stdout + completed.stderr
         self.assertEqual(completed.returncode, 0, output)
-        self.assertIn("Ran 13 tests", output, output)
+        match = re.search(r"Ran (\d+) tests?", output)
+        self.assertIsNotNone(match, output)
+        self.assertGreaterEqual(int(match.group(1)), 13, output)
 
 
 if __name__ == "__main__":

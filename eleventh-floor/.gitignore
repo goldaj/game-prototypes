@@ -29,3 +29,7 @@ local.properties
 # Personal game progress (sample/default files stay versioned)
 save.json
 idle_save.json
+
+# Local recovery artifacts
+save.json.corrupt*
+.decklite_*.tmp
