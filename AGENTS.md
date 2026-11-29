@@ -1,8 +1,8 @@
-# Agent instructions — Python Games
+# Agent instructions — Game Prototypes
 
 **Lire README.md puis docs/CHATGPT_PROJECT_HISTORY.md avant chaque changement.**
 
-Projet : Collection de 9 prototypes Python autonomes : Poste-Slime, Pixel Patchwork, Pong, Frog Crossing, Maze Roguelite, Endless Platformer, Tower Defense, Eleventh Floor et Idle Clicker.
+Projet : Collection de 10 prototypes de jeux autonomes : Poste-Slime, Pixel Patchwork, Pong, Frog Crossing, Maze Roguelite, Endless Platformer, Tower Defense, Eleventh Floor, Idle Clicker et La Septième Aube.
 
 Règles : Conserver les dossiers de chaque jeu et leurs attributions ; commandes à exécuter dans chaque sous-dossier. Ne pas déclarer les jeux finalisés.
 
@@ -19,3 +19,7 @@ Lire `eleventh-floor/AGENTS.md` avant d'intervenir dans ce jeu. Le dossier conti
 ## Idle Clicker (2026-11-29)
 
 Lire `idle-clicker/AGENTS.md` avant d'intervenir. Le jeu reste autonome, avec son propre moteur économique, ses tests et ses sauvegardes locales. La suite racine appelle ses tests en sous-processus depuis son dossier. L'historique de l'import figure dans `idle-clicker/docs/IMPORT_HISTORY.json`.
+
+## La Septième Aube (2026-11-29)
+
+Lire `la-septieme-aube/AGENTS.md` avant d'intervenir. Le jeu reste autonome dans `la-septieme-aube/la_septieme_aube.html` et se lance dans un navigateur. Préserver ses règles, sa progression et sa sauvegarde locale. Ne pas imposer les dépendances ou tests des autres jeux à ce prototype.

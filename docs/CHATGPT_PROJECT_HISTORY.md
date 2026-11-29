@@ -1,9 +1,9 @@
-# Historique de projet ChatGPT — Python Games
+# Historique de projet ChatGPT — Game Prototypes
 
 Archive de transmission à Codex créée le 2026-10-24, **non exhaustive**. Aucun export intégral des anciens échanges n'est disponible dans cette session.
 
 ## Périmètre vérifié dans README.md
-Collection de 7 prototypes Python autonomes : Poste-Slime, Pixel Patchwork, Pong, Frog Crossing, Maze Roguelite, Endless Platformer et Tower Defense.
+À la création de ce journal, la collection comptait 7 prototypes autonomes : Poste-Slime, Pixel Patchwork, Pong, Frog Crossing, Maze Roguelite, Endless Platformer et Tower Defense.
 
 ## Règles de reprise
 Conserver les dossiers de chaque jeu et leurs attributions ; commandes à exécuter dans chaque sous-dossier. Ne pas déclarer les jeux finalisés.
@@ -49,3 +49,9 @@ Assistant (résumé non verbatim) : sélection du prototype Tower Defense après
 **Utilisateur (résumé non verbatim)** : regrouper `idle-clicker-tkinter` dans ce dépôt sous le nom `idle-clicker`, puis supprimer lui-même le dépôt d'origine.
 
 **Assistant (résumé non verbatim)** : import depuis `main` à `4e546d7057cd3b5d1e895829ce89a4a5041574be`. Les trois branches de travail n'ont aucun commit exclusif. Les 17 fichiers suivis et leurs modes ont été copiés et vérifiés par empreintes Git dans le commit `02e473d884d52fa543f88820a93d820f24e0f05b`. Intégration de la documentation et des tests à la collection, sans changement du gameplay. L'historique Git natif n'a pas été transféré ; le manifeste des commits et PR est conservé. Aucun dépôt source supprimé et aucune session graphique exécutée.
+
+## 2026-11-29 — import La Septième Aube et ouverture de la collection
+
+**Utilisateur (résumé non verbatim)** : déplacer `goldaj/la-septieme-aube` dans `goldaj/game-prototypes`, puis supprimer lui-même le dépôt d'origine. Retirer des documents généraux les mentions limitant la collection à Python, désormais ouverte à d'autres technologies.
+
+**Assistant (résumé non verbatim)** : import de l'unique branche `main` source à `b7b57616e38aa5fad617732a13e15af8550a6aa8` sous `la-septieme-aube/`. Les neuf fichiers suivis et leurs modes sont conservés à l'identique (arbre source `17b44c41fdc100fe27b03bcf8bd1692fe2af617b`). Aucun dépôt source supprimé. Les sept états historiques ont été reconstruits à l'identique dans la branche `archive/la-septieme-aube-original` (`8405cd7ed3793e49b75b97ac4182fc3ba4871892`), avec les SHA, messages et dates d'origine référencés dans les messages des nouveaux commits. Les SHA de commits reconstruits diffèrent des originaux ; les sept SHA d'arbres Git sont identiques. README et AGENTS généraux neutralisés quant au périmètre technologique, avec ajout du jeu et conservation des consignes spécifiques. Aucun changement de gameplay ni test de session navigateur.
