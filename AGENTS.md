@@ -23,3 +23,8 @@ Lire `idle-clicker/AGENTS.md` avant d'intervenir. Le jeu reste autonome, avec so
 ## La Septième Aube (2026-11-29)
 
 Lire `la-septieme-aube/AGENTS.md` avant d'intervenir. Le jeu reste autonome dans `la-septieme-aube/la_septieme_aube.html` et se lance dans un navigateur. Préserver ses règles, sa progression et sa sauvegarde locale. Ne pas imposer les dépendances ou tests des autres jeux à ce prototype.
+
+
+## Socle commun des agents
+
+Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
