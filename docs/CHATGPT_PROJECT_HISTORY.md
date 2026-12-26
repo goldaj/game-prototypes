@@ -55,3 +55,10 @@ Assistant (résumé non verbatim) : sélection du prototype Tower Defense après
 **Utilisateur (résumé non verbatim)** : déplacer `goldaj/la-septieme-aube` dans `goldaj/game-prototypes`, puis supprimer lui-même le dépôt d'origine. Retirer des documents généraux les mentions limitant la collection à Python, désormais ouverte à d'autres technologies.
 
 **Assistant (résumé non verbatim)** : import de l'unique branche `main` source à `b7b57616e38aa5fad617732a13e15af8550a6aa8` sous `la-septieme-aube/`. Les neuf fichiers suivis et leurs modes sont conservés à l'identique (arbre source `17b44c41fdc100fe27b03bcf8bd1692fe2af617b`). Aucun dépôt source supprimé. Les sept états historiques ont été reconstruits à l'identique dans la branche `archive/la-septieme-aube-original` (`8405cd7ed3793e49b75b97ac4182fc3ba4871892`), avec les SHA, messages et dates d'origine référencés dans les messages des nouveaux commits. Les SHA de commits reconstruits diffèrent des originaux ; les sept SHA d'arbres Git sont identiques. README et AGENTS généraux neutralisés quant au périmètre technologique, avec ajout du jeu et conservation des consignes spécifiques. Aucun changement de gameplay ni test de session navigateur.
+
+## 2026-12-26 — Vérifier la syntaxe des neuf entrées Python et l’économie d’Idle Clicker
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — Les neuf entrées Python et deux erreurs concordent. Les 13 comparaisons Idle Clicker passent. Aucun sous-dossier de jeu modifié. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).
